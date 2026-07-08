@@ -287,7 +287,7 @@ document.getElementById("contactForm").addEventListener("submit", function (e) {
   setInterval(() => {
     hero.style.backgroundImage = `url(${images[index]})`;
     index = (index + 1) % images.length;
-  }, 3000);
+  }, 9000);
  
 
 
